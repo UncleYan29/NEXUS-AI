@@ -128,7 +128,7 @@ Contributions help fund development, debugging, testing and future improvements.
 Community channels will be announced as the public beta approaches.
 
 - GitHub — Source code, releases, issues and development.
-- Discord — Community, beta testing and discussions. https://discord.gg/7hHDD2f6s
+- Discord — Community, beta testing and discussions. https://discord.gg/4txpMJ58Ts
 - Buy Me a Coffee — Optional support for development. https://buymeacoffee.com/cybertech29
 
 ---
