@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "paths": {
+      "@desktop-bridge": ["./src/utils/electronBridge.ts"],
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "electron/**/*.ts",
+    "src/utils/electronBridge.ts",
+    "src/utils/nexusLogic.ts",
+    "src/types/nexus.ts"
+  ]
+}

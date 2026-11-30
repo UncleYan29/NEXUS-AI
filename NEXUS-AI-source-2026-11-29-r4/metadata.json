@@ -1,0 +1,6 @@
+{
+  "name": "NightGrid AI Studio",
+  "description": "AI-powered video workspace and creative studio chatbot with live preview, media browser, multi-track timeline, and inspector controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
