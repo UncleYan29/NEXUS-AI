@@ -129,7 +129,7 @@ Community channels will be announced as the public beta approaches.
 
 - GitHub — Source code, releases, issues and development.
 - Discord — Community, beta testing and discussions.
-- Buy Me a Coffee — Optional support for development.
+- Buy Me a Coffee — Optional support for development. https://buymeacoffee.com/cybertech29
 
 ---
 
