@@ -1,5 +1,0 @@
-allowBuilds:
-  '@google/genai': false
-  electron-winstaller: false
-  esbuild: false
-  protobufjs: false
